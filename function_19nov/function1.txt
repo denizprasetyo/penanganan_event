@@ -1,0 +1,14 @@
+<!-- <body onunload="alert('Terimakasih, jangan lupa kembali');">
+    <h1>Selamat datang</h1>
+    
+</body> -->
+
+
+<!-- <body>
+    <select name="select1" onchange="handleChange()">
+        <option value="">Pilih Menu</option>
+        <option value="kopi">Kopi</option>
+        <option value="teh">Teh</option>
+        <option value="air_mineral">Air Mineral</option>
+    </select>
+</body> -->

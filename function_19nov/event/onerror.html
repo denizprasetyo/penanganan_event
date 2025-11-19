@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error JS</title>
+</head>
+<body>
+    <!-- saat gambar tidak dapat dimuat/load, akan muncul alert error -->
+    <img src="image.gif" onerror="error()">
+
+<p>Fungsi akan muncul saat gambar error/tidak dapat dimuat</p>
+
+<script>
+function error() {
+  alert('gambar tidak dapat dimuat');
+}
+</script>
+</body>
+</html>

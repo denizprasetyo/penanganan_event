@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onmouseover JS</title>
+</head>
+<body>
+    <!-- Gambar akan membesar saat kursor diarahkan ke gambar nya -->
+     <img onmouseover="bigImg(this)" onmouseout="normalImg(this)" border="0" src="media/smiley.gif" alt="Smiley" width="32" height="32">
+
+<p>arahkan kursor untuk melihat gambar menjadi besar.</p>
+<p>pindahkan kursor dari gambar untuk melihat gambar menjadi ukuran asli</p>
+
+<script>
+function bigImg(x) { // fungsi untuk memperbesar gambar
+  x.style.height = "64px";
+  x.style.width = "64px";
+}
+
+function normalImg(x) { // fungsi untuk memperkecil gambar / ukuran bawaan
+  x.style.height = "32px";
+  x.style.width = "32px";
+}
+</script>
+</body>
+</html>

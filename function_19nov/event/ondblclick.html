@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ondblclick JS</title>
+</head>
+<body>
+     <!-- saat paragraf di double click, maka akan muncul "text baru" -->
+     <script>
+        function klik_dbl() {
+            document.getElementById("print_text").innerHTML += " text baru ";
+        }
+     </script>
+    <p onclick="klik_dbl()">Double click di paragraf ini untuk memunculkan teks</p>
+    <p id="print_text"></p>
+
+</body>
+</html>

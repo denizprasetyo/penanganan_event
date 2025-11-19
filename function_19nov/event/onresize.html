@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onresize JS</title>
+</head>
+<body onresize="myFunction()">
+    <!-- memberi informasi tentang ukuran jendela browser -->
+    <p>coba ubah ukuran browser dengan ctrl + mouse scroll.</p>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  let w = window.outerWidth; // mengambil informasi ukuran lebar jendela
+  let h = window.outerHeight; // mengambil informasi ukuran tinggi jendela
+  let txt = "Window size: width=" + w + ", height=" + h; // print informasi ke form/halaman
+  document.getElementById("demo").innerHTML = txt;
+}
+</script>
+</body>
+</html>
